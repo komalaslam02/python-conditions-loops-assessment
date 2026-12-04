@@ -166,4 +166,4 @@ Restock list              : Amoxil
 ## 7. Author Details
 - **Name:** Komal Aslam
 - **Git UserName:** komalaslam02
-- **Email:** your-email@example.com
+- **Email:** komalaslamdev@gmail.com
